@@ -2,7 +2,7 @@
 
 All user-visible changes are noted here.
 
-## NEXT
+## [1.6.6]
 
 * Support Futhark 0.27.1, which changes the manifests slightly.
 
